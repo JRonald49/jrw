@@ -1,0 +1,30 @@
+{
+  "products": [
+    {
+      "id": 4,
+      "name": "Epoxy River Side Table",
+      "subtitle": "Wood and resin on a vintage sewing machine base.",
+      "wood": "WOOD & RESIN",
+      "kind": "photo",
+      "category": "Furniture",
+      "image": "images/products/epoxy-river-table.png",
+      "price": 500,
+      "placeholder": true,
+      "size": "Dimensions to be confirmed",
+      "description": "A colorful epoxy river side table on a vintage sewing machine base. Placeholder price only; final pricing and availability await owner confirmation."
+    },
+    {
+      "id": 5,
+      "name": "Handcrafted Lap Steel Guitar",
+      "subtitle": "Sapele wood with decorative fretboard inlays.",
+      "wood": "SAPELE",
+      "kind": "photo",
+      "category": "Instruments",
+      "image": "images/products/lap-steel-guitar.png",
+      "price": 300,
+      "placeholder": true,
+      "size": "Specifications to be confirmed",
+      "description": "A handcrafted sapele lap steel guitar with decorative fretboard inlays. Placeholder price only; final pricing and availability await owner confirmation."
+    }
+  ]
+}

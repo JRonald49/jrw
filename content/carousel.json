@@ -1,0 +1,15 @@
+{
+  "intervalMs": 6000,
+  "slides": [
+    {
+      "name": "Table",
+      "src": "images/carousel/epoxy-river-table.jpg",
+      "alt": "Original epoxy river side table image"
+    },
+    {
+      "name": "Guitar",
+      "src": "images/carousel/lap-steel-guitar.jpg",
+      "alt": "Original handcrafted lap steel guitar image"
+    }
+  ]
+}
