@@ -21,7 +21,7 @@
       "kind": "photo",
       "category": "Instruments",
       "image": "images/products/lap-steel-guitar.png",
-      "price": 700,
+      "price": 300,
       "placeholder": true,
       "size": "Specifications to be confirmed",
       "description": "A handcrafted sapele lap steel guitar with decorative fretboard inlays. Placeholder price only; final pricing and availability await owner confirmation."
@@ -34,7 +34,7 @@
       "kind": "photo",
       "category": "Furniture",
       "image": "images/products/Chest of Drawers.png",
-      "price": null,
+      "price": 200,
       "placeholder": true,
       "size": "",
       "description": ""
@@ -60,7 +60,7 @@
       "kind": "photo",
       "category": "Accessories",
       "image": "images/products/Epoxy River trays.png",
-      "price": null,
+      "price": 175,
       "placeholder": true,
       "size": "",
       "description": ""
