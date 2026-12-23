@@ -25,6 +25,59 @@
       "placeholder": true,
       "size": "Specifications to be confirmed",
       "description": "A handcrafted sapele lap steel guitar with decorative fretboard inlays. Placeholder price only; final pricing and availability await owner confirmation."
+    },
+    {
+      "id": 6,
+      "name": "Chest of Drawers",
+      "subtitle": "",
+      "wood": "",
+      "kind": "photo",
+      "category": "Furniture",
+      "image": "images/products/Chest of Drawers.png",
+      "price": null,
+      "placeholder": true,
+      "size": "",
+      "description": ""
+    },
+    {
+      "id": 7,
+      "name": "Epoxy Cups",
+      "subtitle": "",
+      "wood": "",
+      "kind": "photo",
+      "category": "Accessories",
+      "image": "images/products/Epoxy Cups.png",
+      "price": null,
+      "placeholder": true,
+      "size": "",
+      "description": ""
+    },
+    {
+      "id": 8,
+      "name": "Epoxy River Trays",
+      "subtitle": "",
+      "wood": "",
+      "kind": "photo",
+      "category": "Accessories",
+      "image": "images/products/Epoxy River trays.png",
+      "price": null,
+      "placeholder": true,
+      "size": "",
+      "description": ""
+    },
+    {
+      "id": 9,
+      "name": "Santa Tray",
+      "subtitle": "",
+      "wood": "",
+      "kind": "photo",
+      "category": "Accessories",
+      "image": "images/products/Santa Tray.png",
+      "price": null,
+      "placeholder": true,
+      "size": "",
+      "description": ""
     }
   ]
 }
+
