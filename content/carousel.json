@@ -10,6 +10,26 @@
       "name": "Guitar",
       "src": "images/carousel/lap-steel-guitar.jpg",
       "alt": "Original handcrafted lap steel guitar image"
+    },
+    {
+      "name": "Chest of Drawers",
+      "src": "images/products/Chest of Drawers.png",
+      "alt": "Chest of Drawers"
+    },
+    {
+      "name": "Epoxy Cups",
+      "src": "images/products/Epoxy Cups.png",
+      "alt": "Epoxy Cups"
+    },
+    {
+      "name": "Epoxy River Trays",
+      "src": "images/products/Epoxy River trays.png",
+      "alt": "Epoxy River Trays"
+    },
+    {
+      "name": "Santa Tray",
+      "src": "images/products/Santa Tray.png",
+      "alt": "Santa Tray"
     }
   ]
 }
