@@ -73,11 +73,10 @@
       "kind": "photo",
       "category": "Accessories",
       "image": "images/products/Santa Tray.png",
-      "price": null,
+      "price": 75,
       "placeholder": true,
       "size": "",
       "description": ""
     }
   ]
 }
-
