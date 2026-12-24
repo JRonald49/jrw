@@ -41,12 +41,15 @@ module.exports=async(req,res)=>{
    const ip=req.headers["x-forwarded-for"]||"unknown",now=Date.now(),entry=attempts.get(ip)||{count:0,until:0};
    if(entry.until>now)return json(res,429,{error:"Too many login attempts. Wait 15 minutes and try again."});
    const {username,password}=req.body||{},parts=process.env.OWNER_PASSWORD_HASH.split(":");
-   if(!parts[0]||!parts[1]||typeof username!=="string"||typeof password!=="string"||password.length>1024)return json(res,401,{error:"Invalid username or password."});
-   const actual=await scrypt(password,Buffer.from(parts[0],"hex"),32);
-   if(!safeEqual(username,process.env.OWNER_USERNAME)||!safeEqual(actual.toString("hex"),parts[1])){
+   if(parts.length!==2||!/^(?:[0-9a-f]{2})+$/i.test(parts[0])||!/^(?:[0-9a-f]{64}|[0-9a-f]{128})$/i.test(parts[1])||typeof username!=="string"||typeof password!=="string"||password.length>1024)return json(res,401,{error:"Invalid username or password."});
+   // Legacy hashes use a 32-byte key and decoded salt; 64-byte hashes use the hex salt as text.
+   const keyLength=parts[1].length/2;
+   const salt=keyLength===64?parts[0]:Buffer.from(parts[0],"hex");
+   const actual=await scrypt(password,salt,keyLength);
+   if(!safeEqual(username,process.env.OWNER_USERNAME)||!safeEqual(actual.toString("hex"),parts[1].toLowerCase())){
     entry.count++;if(entry.count>=8){entry.until=now+15*60*1000;entry.count=0;}attempts.set(ip,entry);return json(res,401,{error:"Invalid username or password."});
    }
-   attempts.delete(ip);const payload=b64url(JSON.stringify({u:process.env.OWNER_USERNAME,exp:now+TTL,nonce:crypto.randomBytes(12).toString("hex")}));
+   attempts.delete(ip);const payload=b64url(JSON.stringify({u:process.env.OWNER_USERNAME,exp:now+TTL*1000,nonce:crypto.randomBytes(12).toString("hex")}));
    return json(res,200,{ok:true},{"Set-Cookie":COOKIE+"="+encodeURIComponent(payload+"."+sign(payload))+"; "+cookieOptions()});
   }
   if(req.method==="POST"&&action==="logout")return json(res,200,{ok:true},{"Set-Cookie":clearCookie()});
