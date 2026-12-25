@@ -1,5 +1,5 @@
 {
-  "intervalMs": 6000,
+  "intervalMs": 4000,
   "slides": [
     {
       "name": "Table",
